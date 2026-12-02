@@ -1,0 +1,67 @@
+# Reads the card offers of the travel sites and dining apps twice a day and publishes them to docs/v1/,
+# which GitHub Pages serves at https://creditcardmanagerapp-creator.github.io/cardaura-offers/v1/.
+# The reader is built from the (private) app repo's own parsers, checked out with a read-only deploy key.
+name: Card offers feed
+
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 07:00 IST
+    - cron: "30 13 * * *"  # 19:00 IST
+  workflow_dispatch:
+    inputs:
+      sites:
+        description: "Only these sites, comma-separated (e.g. district,eazydiner). Empty reads all."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: offers-feed
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - name: This repo (previous feed in docs/)
+        uses: actions/checkout@v4
+
+      - name: App parsers
+        uses: actions/checkout@v4
+        with:
+          repository: creditcardmanagerapp-creator/CreditCardManager
+          ssh-key: ${{ secrets.APP_REPO_DEPLOY_KEY }}
+          path: .app
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            CreditCardManager/Models/FlightOfferModels.swift
+            CreditCardManager/Services/FlightOfferFetcher.swift
+            CreditCardManager/Services/OfferFeed.swift
+            Tools/OffersFeed/
+
+      - name: Build reader
+        run: .app/Tools/OffersFeed/build.sh "$RUNNER_TEMP/offers-feed"
+
+      - name: Read sites
+        env:
+          SITES: ${{ inputs.sites }}
+        run: |
+          args=(--out "$RUNNER_TEMP/out" --previous docs)
+          if [ -n "$SITES" ]; then args+=(--sites "$SITES"); fi
+          "$RUNNER_TEMP/offers-feed" "${args[@]}"
+
+      - name: Publish
+        run: |
+          rm -rf .app
+          mkdir -p docs
+          rm -rf docs/v1
+          cp -R "$RUNNER_TEMP/out/v1" docs/v1
+          touch docs/.nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git commit -q -m "Offers $(date -u +%Y-%m-%dT%H:%MZ)" || { echo "No change"; exit 0; }
+          git push
