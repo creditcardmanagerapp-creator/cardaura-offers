@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-02T20:01:26Z",
+  "generatedAt" : "2026-12-02T20:22:09Z",
   "products" : {
     "dining" : {
       "offers" : 35,
@@ -7,12 +7,12 @@
       "sitesOK" : 8
     },
     "flight" : {
-      "offers" : 143,
+      "offers" : 142,
       "sites" : 6,
       "sitesOK" : 5
     },
     "grocery" : {
-      "offers" : 43,
+      "offers" : 40,
       "sites" : 7,
       "sitesOK" : 7
     },
@@ -20,6 +20,11 @@
       "offers" : 52,
       "sites" : 6,
       "sitesOK" : 5
+    },
+    "shopping" : {
+      "offers" : 147,
+      "sites" : 6,
+      "sitesOK" : 6
     }
   },
   "schema" : 1
