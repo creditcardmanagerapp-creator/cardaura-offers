@@ -1,15 +1,20 @@
 {
-  "generatedAt" : "2026-12-02T16:58:30Z",
+  "generatedAt" : "2026-12-02T20:01:26Z",
   "products" : {
     "dining" : {
-      "offers" : 7,
-      "sites" : 4,
-      "sitesOK" : 2
+      "offers" : 35,
+      "sites" : 10,
+      "sitesOK" : 8
     },
     "flight" : {
-      "offers" : 142,
+      "offers" : 143,
       "sites" : 6,
       "sitesOK" : 5
+    },
+    "grocery" : {
+      "offers" : 43,
+      "sites" : 7,
+      "sitesOK" : 7
     },
     "hotel" : {
       "offers" : 52,
