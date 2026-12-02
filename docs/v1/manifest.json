@@ -1,0 +1,21 @@
+{
+  "generatedAt" : "2026-12-02T16:58:30Z",
+  "products" : {
+    "dining" : {
+      "offers" : 7,
+      "sites" : 4,
+      "sitesOK" : 2
+    },
+    "flight" : {
+      "offers" : 142,
+      "sites" : 6,
+      "sitesOK" : 5
+    },
+    "hotel" : {
+      "offers" : 52,
+      "sites" : 6,
+      "sitesOK" : 5
+    }
+  },
+  "schema" : 1
+}
