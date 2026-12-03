@@ -1,30 +1,30 @@
 {
-  "generatedAt" : "2026-12-02T20:22:09Z",
+  "generatedAt" : "2026-12-03T19:27:21Z",
   "products" : {
     "dining" : {
-      "offers" : 35,
-      "sites" : 10,
-      "sitesOK" : 8
+      "offers" : 37,
+      "sites" : 13,
+      "sitesOK" : 11
     },
     "flight" : {
-      "offers" : 142,
+      "offers" : 139,
       "sites" : 6,
       "sitesOK" : 5
     },
     "grocery" : {
-      "offers" : 40,
-      "sites" : 7,
-      "sitesOK" : 7
+      "offers" : 45,
+      "sites" : 10,
+      "sitesOK" : 10
     },
     "hotel" : {
-      "offers" : 52,
+      "offers" : 59,
       "sites" : 6,
       "sitesOK" : 5
     },
     "shopping" : {
-      "offers" : 147,
-      "sites" : 6,
-      "sitesOK" : 6
+      "offers" : 150,
+      "sites" : 9,
+      "sitesOK" : 9
     }
   },
   "schema" : 1
