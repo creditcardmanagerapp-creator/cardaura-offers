@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   feed:
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     timeout-minutes: 60
     steps:
       - name: This repo (previous feed in docs/)
