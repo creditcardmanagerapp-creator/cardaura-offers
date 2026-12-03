@@ -41,7 +41,7 @@ https://creditcardmanagerapp-creator.github.io/cardaura-offers/v1/manifest.json
 
 ## How it runs
 
-`.github/workflows/offers.yml` runs at 07:00 and 19:00 IST on a macOS runner. It builds the reader from
+`.github/workflows/offers.yml` runs at 06:47 and 18:47 IST on a macOS runner. It builds the reader from
 the app repo's own parsers (`Tools/OffersFeed/build.sh`), checked out with the read-only deploy key in
 the `APP_REPO_DEPLOY_KEY` secret, and commits the new `docs/v1/`. Run it by hand from the Actions tab
 (**Run workflow**), optionally for a few sites only.
