@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-08T03:02:45Z",
+  "generatedAt" : "2026-12-08T11:54:30Z",
   "goldRates" : 5,
   "products" : {
     "dining" : {
@@ -23,12 +23,12 @@
       "sitesOK" : 5
     },
     "jewellery" : {
-      "offers" : 31,
+      "offers" : 32,
       "sites" : 16,
-      "sitesOK" : 12
+      "sitesOK" : 13
     },
     "shopping" : {
-      "offers" : 732,
+      "offers" : 739,
       "sites" : 15,
       "sitesOK" : 13
     }
