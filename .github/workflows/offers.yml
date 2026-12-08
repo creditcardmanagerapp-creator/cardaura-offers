@@ -49,7 +49,7 @@ jobs:
         env:
           SITES: ${{ inputs.sites }}
         run: |
-          args=(--out "$RUNNER_TEMP/out" --previous docs)
+          args=(--out "$RUNNER_TEMP/out" --previous docs --curated .app/Tools/OffersFeed/curated)
           if [ -n "$SITES" ]; then args+=(--sites "$SITES"); fi
           "$RUNNER_TEMP/offers-feed" "${args[@]}"
 
