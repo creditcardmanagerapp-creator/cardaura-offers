@@ -1,10 +1,10 @@
 {
-  "generatedAt" : "2026-12-07T09:53:35Z",
+  "generatedAt" : "2026-12-08T03:02:45Z",
   "goldRates" : 5,
   "products" : {
     "dining" : {
-      "offers" : 54,
-      "sites" : 18,
+      "offers" : 279,
+      "sites" : 19,
       "sitesOK" : 16
     },
     "flight" : {
@@ -13,24 +13,24 @@
       "sitesOK" : 5
     },
     "grocery" : {
-      "offers" : 48,
-      "sites" : 15,
+      "offers" : 74,
+      "sites" : 16,
       "sitesOK" : 13
     },
     "hotel" : {
-      "offers" : 60,
+      "offers" : 61,
       "sites" : 6,
       "sitesOK" : 5
     },
     "jewellery" : {
-      "offers" : 1,
-      "sites" : 15,
-      "sitesOK" : 11
+      "offers" : 31,
+      "sites" : 16,
+      "sitesOK" : 12
     },
     "shopping" : {
-      "offers" : 154,
-      "sites" : 14,
-      "sitesOK" : 12
+      "offers" : 732,
+      "sites" : 15,
+      "sitesOK" : 13
     }
   },
   "schema" : 1
