@@ -1,9 +1,9 @@
 {
-  "generatedAt" : "2026-12-09T12:49:50Z",
+  "generatedAt" : "2026-12-10T04:16:45Z",
   "goldRates" : 6,
   "products" : {
     "dining" : {
-      "offers" : 281,
+      "offers" : 283,
       "sites" : 19,
       "sitesOK" : 17
     },
@@ -18,19 +18,19 @@
       "sitesOK" : 14
     },
     "hotel" : {
-      "offers" : 60,
+      "offers" : 61,
       "sites" : 6,
       "sitesOK" : 5
     },
     "jewellery" : {
       "offers" : 32,
       "sites" : 16,
-      "sitesOK" : 16
+      "sitesOK" : 15
     },
     "shopping" : {
-      "offers" : 739,
+      "offers" : 741,
       "sites" : 15,
-      "sitesOK" : 15
+      "sitesOK" : 14
     }
   },
   "schema" : 1
