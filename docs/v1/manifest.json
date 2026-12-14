@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-14T04:28:08Z",
+  "generatedAt" : "2026-12-14T15:43:11Z",
   "goldRates" : 6,
   "products" : {
     "dining" : {
@@ -8,7 +8,7 @@
       "sitesOK" : 15
     },
     "flight" : {
-      "offers" : 103,
+      "offers" : 105,
       "sites" : 6,
       "sitesOK" : 4
     },
@@ -18,7 +18,7 @@
       "sitesOK" : 13
     },
     "hotel" : {
-      "offers" : 31,
+      "offers" : 33,
       "sites" : 6,
       "sitesOK" : 4
     },
