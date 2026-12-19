@@ -1,9 +1,9 @@
 {
-  "generatedAt" : "2026-12-19T06:15:25Z",
+  "generatedAt" : "2026-12-19T17:42:22Z",
   "goldRates" : 6,
   "products" : {
     "dining" : {
-      "offers" : 272,
+      "offers" : 288,
       "sites" : 19,
       "sitesOK" : 16
     },
