@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Back to Cardaura</title></head>
+<body style="font-family:-apple-system,sans-serif;padding:2em;text-align:center">
+<p id="m">Returning to Cardaura…</p>
+<script>
+var target = "creditcardmanager://broker/upstox" + window.location.search;
+window.location.replace(target);
+document.getElementById("m").innerHTML = '<a href="' + target.replace(/"/g, "") + '">Open Cardaura</a>';
+</script>
+</body></html>
