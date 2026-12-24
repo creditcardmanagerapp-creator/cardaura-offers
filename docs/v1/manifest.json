@@ -1,6 +1,6 @@
 {
   "equityPrices" : 5011,
-  "generatedAt" : "2026-12-23T19:39:56Z",
+  "generatedAt" : "2026-12-24T07:39:49Z",
   "goldRates" : 6,
   "products" : {
     "dining" : {
@@ -29,7 +29,7 @@
       "sitesOK" : 17
     },
     "shopping" : {
-      "offers" : 735,
+      "offers" : 736,
       "sites" : 15,
       "sitesOK" : 14
     }
