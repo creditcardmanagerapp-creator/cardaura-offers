@@ -1,25 +1,25 @@
 {
   "equityPrices" : 4973,
-  "generatedAt" : "2027-01-01T20:55:22Z",
+  "generatedAt" : "2027-01-02T07:47:01Z",
   "goldRates" : 6,
   "products" : {
     "dining" : {
-      "offers" : 252,
+      "offers" : 254,
       "sites" : 19,
       "sitesOK" : 17
     },
     "flight" : {
-      "offers" : 94,
+      "offers" : 92,
       "sites" : 6,
       "sitesOK" : 4
     },
     "grocery" : {
-      "offers" : 78,
+      "offers" : 79,
       "sites" : 16,
       "sitesOK" : 16
     },
     "hotel" : {
-      "offers" : 30,
+      "offers" : 29,
       "sites" : 6,
       "sitesOK" : 4
     },
@@ -29,7 +29,7 @@
       "sitesOK" : 17
     },
     "shopping" : {
-      "offers" : 1051,
+      "offers" : 1052,
       "sites" : 15,
       "sitesOK" : 15
     }
